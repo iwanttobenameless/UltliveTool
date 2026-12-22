@@ -97,7 +97,7 @@ UltLive 是一个 Windows 桌面端的 Unity 游戏运行时编辑器。它把�
 ## 系统要求
 
 - Windows 10 / Windows 11（x64）
-- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)（仅单文件版 `UltLiveTool.exe` 需要；`full/` 版本不需要）
+- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)
 - 工具需要与目标游戏相同或更高的权限
 - 仅支持 Unity 游戏（Mono / IL2CPP）；IL2CPP 游戏需保留 `il2cpp_*` 导出（绝大多数 Unity 游戏默认保留）
 
