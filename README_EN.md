@@ -97,7 +97,7 @@ The MCP mode in Settings decides how the server connects to the running tool: **
 ## System requirements
 
 - Windows 10 / Windows 11 (x64)
-- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0) (only the single-file `UltLiveTool.exe` needs it; the `full/` build does not)
+- [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)
 - The tool needs the same or higher privileges as the target game
 - Unity games only (Mono / IL2CPP); IL2CPP games must keep their `il2cpp_*` exports (kept by default in the vast majority of Unity games)
 
